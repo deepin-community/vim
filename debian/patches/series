@@ -5,3 +5,4 @@ Set-NoDisplay-true-for-vim-desktop.patch
 CVE-2026-52858.patch
 CVE-2026-52860.patch
 CVE-2026-57456.patch
+CVE-2026-134832.patch

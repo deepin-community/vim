@@ -6,6 +6,10 @@ vim (2:9.2.0524-1deepin2) unstable; urgency=medium
     exec() of reconstructed definitions.
   * CVE-2026-57456: Fix possible code execution via pythoncomplete
     docstring triple-quote escaping.
+  * fix(cve): CVE-2026-134832 (medium) - [security]: 'tagsecure' can be
+    bypassed by escapes   Upstream:
+    https://github.com/vim/vim/commit/8da4660cf4068e6812b4eacdf78c8b05c7
+    774d9a
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 01 Jul 2026 14:20:00 +0800
 
